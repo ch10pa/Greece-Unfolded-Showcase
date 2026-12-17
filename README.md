@@ -48,7 +48,7 @@ Grey is closed, green is open, gold is the best time. The gorge is open in Augus
 
 I haven’t checked these places in person. Each page lists its sources and the date of the last check.
 
-When something is missing, such as parking or wheelchair access, the page says so. Filters work the same way: ask for step-free places and you won’t get one where access is unknown. Ticket prices and opening hours appear only where an official source states them, so many places don’t have them yet, and 150 places have no photograph.
+When something is missing, such as parking or wheelchair access, the page says so. Filters work the same way: ask for step-free places and you won’t get one where access is unknown. Ticket prices and opening hours appear only where an official source states them, so many places don’t have them yet, and 53 places have no photograph.
 
 ## How I built it
 
