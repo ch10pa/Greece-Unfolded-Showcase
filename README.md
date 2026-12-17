@@ -2,7 +2,7 @@
 
 “We have a free weekend in January. Is anything worth the drive?”
 
-**Greece Unfolded** is a map of what to experience in Greece, and when. It’s written in Greek and holds **363 places and events** in all 13 regions, from gorges and hot springs to carnivals, museums and chestnut festivals.
+**Greece Unfolded** is a map of what to experience in Greece, and when. It’s written in Greek and holds **572 places and events** in all 13 regions, from gorges and hot springs to carnivals, museums and chestnut festivals.
 
 I built it because most travel maps tell you where a place is and leave out the month. A gorge closes for the winter. A lake has its birds in one season and not in the next. Here you can start from the date.
 
@@ -12,13 +12,13 @@ I built it because most travel maps tell you where a place is and leave out the 
 
 ## A weekend in January
 
-Open the map, choose **Πότε** (when) and pick **Ιανουάριος**. Then keep only what is **happening** that month. Out of 363, four remain:
+Open the map, choose **Πότε** (when) and pick **Ιανουάριος**. Then keep only what is **happening** that month. Out of 572, four remain:
 
 ![The map filtered to events in January: four results in Trikala, Drama, Kozani and Kastoria, each with its dates](images/january.png)
 
 The Mill of the Elves in Trikala, Oneiroupoli in Drama and the Momogeri of Kozani all run until 6 January. The Ragoutsaria carnival in Kastoria takes over from the 6th to the 8th. So the first days of the month are the ones to keep free.
 
-If you can only go later, switch to **best season** instead. That gives 69 places. Choose Epirus under **Πού** (where) and you’re down to three: the village of Metsovo, its Averoff Gallery and the Perama Cave.
+If you can only go later, switch to **best season** instead. That gives 107 places. Choose Epirus under **Πού** (where) and you’re down to three: the village of Metsovo, its Averoff Gallery and the Perama Cave.
 
 ## Reading the map
 
@@ -48,7 +48,7 @@ Grey is closed, green is open, gold is the best time. The gorge is open in Augus
 
 I haven’t checked these places in person. Each page lists its sources and the date of the last check.
 
-When something is missing, such as parking or wheelchair access, the page says so. Filters work the same way: ask for step-free places and you won’t get one where access is unknown. There are no opening hours or ticket prices yet, and 21 places have no photograph.
+When something is missing, such as parking or wheelchair access, the page says so. Filters work the same way: ask for step-free places and you won’t get one where access is unknown. Ticket prices and opening hours appear only where an official source states them, so many places don’t have them yet, and 150 places have no photograph.
 
 ## How I built it
 
