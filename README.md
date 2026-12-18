@@ -2,7 +2,7 @@
 
 “We have a free weekend in January. Is anything worth the drive?”
 
-**Greece Unfolded** is a map of what to experience in Greece, and when. It’s written in Greek and holds **572 places and events** in all 13 regions, from gorges and hot springs to carnivals, museums and chestnut festivals.
+**Greece Unfolded** is a map of what to experience in Greece, and when. It’s written in Greek and holds **671 places and events** in all 13 regions, from gorges and hot springs to carnivals, museums and chestnut festivals.
 
 I built it because most travel maps tell you where a place is and leave out the month. A gorge closes for the winter. A lake has its birds in one season and not in the next. Here you can start from the date.
 
@@ -12,7 +12,7 @@ I built it because most travel maps tell you where a place is and leave out the 
 
 ## A weekend in January
 
-Open the map, choose **Πότε** (when) and pick **Ιανουάριος**. Then keep only what is **happening** that month. Out of 572, four remain:
+Open the map, choose **Πότε** (when) and pick **Ιανουάριος**. Then keep only what is **happening** that month. Out of 671, four remain:
 
 ![The map filtered to events in January: four results in Trikala, Drama, Kozani and Kastoria, each with its dates](images/january.png)
 
@@ -48,7 +48,7 @@ Grey is closed, green is open, gold is the best time. The gorge is open in Augus
 
 I haven’t checked these places in person. Each page lists its sources and the date of the last check.
 
-When something is missing, such as parking or wheelchair access, the page says so. Filters work the same way: ask for step-free places and you won’t get one where access is unknown. Ticket prices and opening hours appear only where an official source states them, so many places don’t have them yet, and 25 places have no photograph.
+When something is missing, such as parking or wheelchair access, the page says so. Filters work the same way: ask for step-free places and you won’t get one where access is unknown. Ticket prices and opening hours appear only where an official source states them, so many places don’t have them yet, and every place has a photograph, though 33 show the surrounding area, not the place itself.
 
 ## How I built it
 
